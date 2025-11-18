@@ -40,7 +40,7 @@ declare global {
 }
 
 function App() {
-  const [provider, setProvider] = useState<ethers.BrowserProvider | null>(null);
+  
   const [signer, setSigner] = useState<ethers.Signer | null>(null);
   const [account, setAccount] = useState<string>("");
 
@@ -90,7 +90,7 @@ if (network.chainId !== TARGET_CHAIN_ID) {
       const signer = await prov.getSigner();
       const addr = await signer.getAddress();
 
-      setProvider(prov);
+      
       setSigner(signer);
       setAccount(addr);
       setStatus("Connected");
